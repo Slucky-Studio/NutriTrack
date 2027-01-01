@@ -1,4 +1,4 @@
-const C='nutritrack-804226a570',F=["./","app.css","app.js","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest","p-4HD3ZF5T.js","p-5C3BSGY5.js","p-5PHMHODP.js","p-B6UTHM45.js","p-MJRFY5DI.js","p-OHB34DCS.js","p-OHGY3Q6M.js","p-PDCZOIT3.js","p-TEFIRA22.js","p-U5VL5QC5.js","p-VGUDJFBA.js","p-WXWJOY4S.js","p-XLNL5CTJ.js","p-YXIECSVU.js"];
+const C='nutritrack-de8c4334a6',F=["./","app.css","app.js","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest","p-4HD3ZF5T.js","p-5C3BSGY5.js","p-5PHMHODP.js","p-B6UTHM45.js","p-MJRFY5DI.js","p-OHB34DCS.js","p-OHGY3Q6M.js","p-PDCZOIT3.js","p-TEFIRA22.js","p-U5VL5QC5.js","p-VGUDJFBA.js","p-WXWJOY4S.js","p-XLNL5CTJ.js","p-YXIECSVU.js"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F.map(f=>new Request(f,{cache:'reload'}))))));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('nutritrack-')&&x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;
